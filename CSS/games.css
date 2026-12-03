@@ -1,0 +1,15 @@
+@charset "UTF-8";
+
+ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+
+li {
+    max-width: 65%;
+    margin-top: 2em;
+    margin-bottom: 2em;
+}

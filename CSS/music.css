@@ -1,0 +1,39 @@
+@charset "utf-8";
+
+img {
+    max-width: 200px;
+    max-height: 200px;
+}
+div {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+h4 {
+    text-align: center;
+}
+
+div > p#intoM {
+    display: flex;
+    justify-content: center;
+    max-width: 80%;
+    text-align: center;
+    margin-bottom: 5em;
+}
+
+
+.rightS {
+    text-align: right;
+}
+.rightS > p {
+    max-width: 75%;
+    margin-right: .5em;
+}
+
+.leftS {
+    text-align: left;
+}
+.leftS > p {
+    max-width: 75%;
+    margin-left: .5em;
+}

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf8">
+        <link href="CSS/main_styles.css" rel="stylesheet"/>
+        <link href="CSS/donationform.css" rel="stylesheet"/>
+        <script src="JavaSkript/stuff.js" defer></script>
+    </head>
+    <body>
+        <form id="payment">
+
+            <legend>---Donate Pls---</legend>
+            <br>
+
+            <div>
+            <label for="firstBox">First Name</label>
+            <input id="firstBox" type="text" name="fName">
+            </div>
+
+            <div><label for="lastBox">Last Name</label>
+            <input id="lastBox" name="lName">
+            </div>
+
+            <div>
+            <label for="streetBox">Street Adress</label>
+            <input id="streetBox" type="text" name="street">
+            </div>
+
+            <div>
+            <label for="city">City</label>
+            <input id="cityBox" type="text" name="city">
+            </div>
+
+            <div>
+            <label for="stateBox">State</label>
+            <input id="stateBox" type="text" name="state" list="stateList">
+            </div>
+
+            <div>
+            <label for="zipBox">zip</label>
+            <input id="zipBox" type="text" name="zip" pattern="^\d{5}(-\d{4})?$">
+            </div>
+
+            <div>
+            <label for="countryBox">Country</label>
+            <input id="countryBox" type="text" name="county" value="United States">
+            </div>
+
+            <div>
+            <label for="phoneBox">Phone</label>
+            <input id="phoneBox" type="text" name="phone" pattern="^\d{10}$|^(\(\d{3}\)\s*)?\d{3}[\s-]?\d{4}$">
+            </div>
+         
+            <div>
+            <label for="cardBox">Creid Card Number</label>
+            <input id="cardBox" type="text" required="required" pattern="^(?:4[0-9]{12}(?:[0-9]{3})?|5[1-5][0-9]{14}|6(?:011|5[0-9][0-9])[0-9]{12}|3[47][0-9]{13}|3(?:0[0-5]|[68][0-9])[0-9]{11}|(?:2131|1800|35\d{3})\d{11})$">
+            </div>
+
+            <div>
+            <label for="exdate">Expiration Date</label>
+            <input id="month" type="text" pattern="^(0?[1-9]|1[0-2])$">/<input id="year"type="text" pattern="^\d{4}$">
+            </div>
+
+            <div>
+            <label for="cscBox">CSC</label>
+            <input id="cscBox" type="text" required="required" max-length="3" pattern="^\d{3}$.">
+            </div>
+    </body>

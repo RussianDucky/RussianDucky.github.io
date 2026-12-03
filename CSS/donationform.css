@@ -1,0 +1,22 @@
+@charset "utf-8";
+
+input,select {
+    background: black;
+    color: rgb(61, 194, 61);
+    font-family: "IBM DOS VGA 9x16";
+    border: none;
+}
+div {
+    margin: .5em 0 .5em 0;
+}
+form {
+    display: flex;
+    flex-direction: column;
+    justify-content: left;
+}
+input#month{
+    max-width: 1.4em;
+}
+input#year {
+    max-width: 2.8em;
+}

@@ -1,0 +1,93 @@
+@charset "utf-8";
+html {
+    color: rgb(61, 194, 61);
+    background: black;
+    font-family: "IBM DOS VGA 9x16";
+}
+
+@font-face {
+  font-family: "IBM DOS VGA 9x16";
+  src: url('../IBM\ DOS\ VGA\ 9x16.ttf') format('truetype');
+}
+
+
+
+/* User input */
+#newLine {
+    visibility: hidden;
+}
+#hiddenInput {
+    position: fixed;
+    opacity: 0;
+    pointer-events: none;
+}
+#outTxt::after {
+    content: "\00a0";
+    background: rgb(61, 194, 61);
+    margin-left: 2px;
+}
+
+#fileList {
+    display: none;
+}
+.idle::after {
+    animation: blink 1s step-end infinite;
+}
+div#outTxt {
+    display: inline;
+}
+
+
+/* Username login animation */
+div#log {
+    display: inline;
+}
+div#log::after {
+    content: "\00a0";
+    background: rgb(61, 194, 61);
+    margin-left: 2px;
+}
+div#log.done::after {
+    background: black;
+}
+
+
+/* Password login animation */
+div#passwdLine {
+    visibility: hidden;
+}
+div#passwdLine {
+    display: inline;
+}
+div#passwd {
+    display: inline;
+}
+div#passwd::after {
+    content: "\00a0";
+    background: rgb(61, 194, 61);
+    margin-left: 2px;
+}
+div#passwd.done::after {
+    background: black;
+}
+
+
+/* cursor keyframe */
+
+@keyframes blink {
+    50% {opacity: 0; }
+}
+
+div#inputtext {
+    display: none;
+}
+
+
+
+/*mobile view*/
+
+@media screen and (max-width: 480px) {
+     div {
+        font-size: .9em;
+     }
+}
